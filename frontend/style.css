@@ -1,0 +1,223 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #071227, #020817);
+    color: #ffffff;
+}
+
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 320px;
+    background: rgba(23, 34, 60, 0.95);
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 24px 20px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 44px;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #7c4dff, #5b8cff);
+    box-shadow: 0 0 20px rgba(124, 77, 255, 0.35);
+}
+
+.brand h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.nav-item {
+    background: transparent;
+    color: #aeb9d6;
+    border: none;
+    text-align: left;
+    padding: 22px 22px;
+    border-radius: 20px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.nav-item.active,
+.nav-item:hover {
+    background: rgba(108, 94, 255, 0.24);
+    color: #ffffff;
+}
+
+.main {
+    flex: 1;
+}
+
+.header {
+    padding: 38px 48px 26px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.header h2 {
+    margin: 0;
+    font-size: 42px;
+    font-weight: 700;
+}
+
+.content {
+    padding: 36px 48px;
+}
+
+.card {
+    max-width: 1100px;
+    background: rgba(18, 31, 57, 0.94);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 30px;
+    padding: 42px;
+    box-shadow: 0 16px 50px rgba(0, 0, 0, 0.3);
+}
+
+.card h3 {
+    margin-top: 0;
+    margin-bottom: 28px;
+    font-size: 28px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    margin-top: 18px;
+    color: #94a3b8;
+    font-size: 16px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 20px 24px;
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: #0a1530;
+    color: #ffffff;
+    font-size: 18px;
+    outline: none;
+}
+
+.primary-btn {
+    width: 100%;
+    margin-top: 30px;
+    padding: 20px 24px;
+    border: none;
+    border-radius: 18px;
+    background: linear-gradient(90deg, #8b5cf6, #6366f1);
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 10px 24px rgba(99, 102, 241, 0.35);
+}
+
+.message {
+    margin-top: 18px;
+    color: #93c5fd;
+    font-size: 16px;
+}
+
+.error {
+    margin-top: 18px;
+    color: #fda4af;
+    font-size: 16px;
+}
+
+.info-text {
+    color: #aeb9d6;
+}
+
+.result-card {
+    margin-top: 28px;
+    padding: 24px;
+    border-radius: 20px;
+    background: rgba(8, 16, 34, 0.95);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.result-card h4 {
+    margin-top: 0;
+    font-size: 24px;
+}
+
+.result-section {
+    margin-top: 22px;
+}
+
+.result-section h5 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+ul {
+    margin: 0;
+    padding-left: 22px;
+}
+
+li {
+    margin-bottom: 10px;
+    color: #dbe4ff;
+}
+
+.hidden {
+    display: none;
+}
+
+.step-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.step-chip {
+    padding: 12px 18px;
+    border-radius: 999px;
+    background: rgba(108, 94, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.toast {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    min-width: 260px;
+    max-width: 420px;
+    padding: 18px 22px;
+    border-radius: 16px;
+    color: white;
+    font-size: 16px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.toast-success {
+    background: #1e293b;
+    border-left: 5px solid #22c55e;
+}
+
+.toast-error {
+    background: #1e293b;
+    border-left: 5px solid #ef4444;
+}

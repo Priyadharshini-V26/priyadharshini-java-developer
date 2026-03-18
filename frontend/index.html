@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FlowForge</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="app">
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="logo"></div>
+            <h1>FlowForge</h1>
+        </div>
+
+        <nav class="nav">
+            <button class="nav-item active" data-tab="workflows">🌊 Workflows</button>
+            <button class="nav-item" data-tab="rules">⚡ Rules</button>
+            <button class="nav-item" data-tab="steps">🛣️ Steps</button>
+            <button class="nav-item" data-tab="execution">🚀 Run Execution</button>
+        </nav>
+    </aside>
+
+    <main class="main">
+        <header class="header">
+            <h2 id="pageTitle">Workflows</h2>
+        </header>
+
+        <section class="content">
+            <div class="card tab-content" id="workflowsTab">
+                <h3>Create New Workflow</h3>
+
+                <label for="workflowName">Workflow Name</label>
+                <input type="text" id="workflowName" placeholder="e.g. Expense Approval" />
+
+                <button class="primary-btn" id="createWorkflowBtn">Create Workflow</button>
+
+                <div id="workflowMessage" class="message"></div>
+            </div>
+
+            <div class="card tab-content hidden" id="rulesTab">
+                <h3>Rules</h3>
+
+                <label for="ruleCondition">Condition</label>
+                <input type="text" id="ruleCondition" placeholder="e.g. amount > 100000" />
+
+                <label for="ruleNextStep">Next Step</label>
+                <select id="ruleNextStep">
+                    <option value="CEO Approval">CEO Approval</option>
+                    <option value="Manager Approval">Manager Approval</option>
+                </select>
+
+                <button class="primary-btn" id="createRuleBtn">Create Rule</button>
+
+                <div id="ruleMessage" class="message"></div>
+            </div>
+
+            <div class="card tab-content hidden" id="stepsTab">
+                <h3>Steps</h3>
+                <p class="info-text">Your backend is already using steps from the database.</p>
+
+                <div class="step-box">
+                    <div class="step-chip">Start</div>
+                    <div class="step-chip">Manager Approval</div>
+                    <div class="step-chip">CEO Approval</div>
+                </div>
+            </div>
+
+            <div class="card tab-content hidden" id="executionTab">
+                <h3>Run Workflow Execution</h3>
+
+                <label for="amount">Amount</label>
+                <input type="number" id="amount" placeholder="Enter amount" />
+
+                <button class="primary-btn" id="runExecutionBtn">Start Execution</button>
+
+                <div id="executionError" class="error"></div>
+
+                <div id="resultCard" class="result-card hidden">
+                    <h4 id="resultWorkflowName"></h4>
+                    <p><strong>Status:</strong> <span id="resultStatus"></span></p>
+                    <p><strong>Timestamp:</strong> <span id="resultTimestamp"></span></p>
+
+                    <div class="result-section">
+                        <h5>Steps</h5>
+                        <ul id="resultSteps"></ul>
+                    </div>
+
+                    <div class="result-section">
+                        <h5>Logs</h5>
+                        <ul id="resultLogs"></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</div>
+
+<div id="toast" class="toast hidden"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
